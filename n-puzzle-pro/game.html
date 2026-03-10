@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sliding Puzzle Game</title>
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <h2 id="levelTitle"></h2>
+    <div class="stats">Moves: <span id="moves">0</span></div>
+
+    <div class="puzzle" id="puzzle"></div>
+
+    <div class="controls">
+        <button id="shuffleBtn">Shuffle</button>
+        <button id="bestBtn">Best Move</button>
+    </div>
+
+    <div class="heuristic-board">
+        Heuristic Score: <span id="heuristicScore">0</span>
+    </div>
+
+</div>
+
+<div id="congrats" class="congrats hidden">Level Complete!</div>
+<div id="congrats" class="congrats hidden">
+    <div class="win-box">
+        <p>Level Complete!</p>
+        <button id="backToMap">Back to Map</button>
+    </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/game.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+body{
+    margin:0;
+    background:url('../assets/bg3.jpeg') no-repeat center center/cover;
+    font-family:sans-serif;
+    color:rgb(13, 10, 10);
+}
+
+/* Proper layout container */
+.game-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+}
+.win-box {
+    text-align: center;
+}
+
+.win-box button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* Title */
+h2{
+    font-size:40px;
+    font-weight:800;
+    text-shadow:0 0 15px #00eaff;
+}
+
+/* Moves */
+.stats{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+/* Puzzle Board */
+.puzzle{
+    position:relative;
+    margin:20px 0;
+}
+
+/* Tiles */
+.tile{
+    position:absolute;
+    width:90px;
+    height:90px;
+    background:white;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.tile:hover{
+    transform:scale(1.05);
+}
+
+/* Hint glow */
+.hint-glow{
+    box-shadow:0 0 20px 5px gold !important;
+}
+
+/* Buttons */
+.controls{
+    display:flex;
+    gap:15px;
+    margin-bottom:10px;
+}
+
+.controls button{
+    padding:8px 16px;
+    border:none;
+    border-radius:8px;
+    background:#ff9800;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.controls button:hover{
+    background:#e68900;
+}
+
+/* Heuristic */
+.heuristic-board{
+    font-size:18px;
+    text-shadow:0 0 8px cyan;
+}
+
+/* Congrats overlay */
+.congrats{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.85);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:60px;
+    color:gold;
+}
+
+.hidden{
+    display:none;
+}
